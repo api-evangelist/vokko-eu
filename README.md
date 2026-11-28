@@ -1,4 +1,4 @@
-# vokko-eu
+# Vokko
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,108 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vokko-eu is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vokko.eu/
+Vokko provides a multi‑protocol index for agent‑driven commerce and tooling. It surfaces capabilities across UCP, ACP, AP2, TAP, MCP, A2A, x402, MPP and llms.txt, offering a searchable matrix of what machines can do at any URL. The site also hosts an OpenAPI spec describing its API endpoints and includes pricing, documentation and a developer portal.
+
+**Areas:** Company · Agent · Commerce · Multi-protocol · Index
+
+## Vokko on APIs.io
+
+Everything profiled for Vokko is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vokko-eu/](https://apis.io/providers/vokko-eu/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Vokko Api Keys API](https://apis.io/apis/vokko-eu/vokko-eu-api-keys-api/) — The Api Keys API from Vokko, for api keys.
+- [Vokko Hosts API](https://apis.io/apis/vokko-eu/vokko-eu-hosts-api/) — The Hosts API from Vokko, for hosts.
+- [Vokko Paid API](https://apis.io/apis/vokko-eu/vokko-eu-paid-api/) — x402 USDC on Base (eip155:8453). Full refresh $0.02. One protocol $0.005. Batch $0.01 + $0.002 × N.
+- [Vokko .well Known API](https://apis.io/apis/vokko-eu/vokko-eu-well-known-api/) — The .well Known API from Vokko, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vokko Agentic Access](https://apis.io/agentic-access/vokko-eu/vokko-eu-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vokko API Rules](https://apis.io/rules/vokko-eu/vokko-eu-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vokko Domain Security](https://apis.io/security/vokko-eu/vokko-eu-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vokko.eu/)
+- [API reference](https://vokko.eu/api/v1/hosts/{domain})
+- [Pricing](https://vokko.eu/pricing)
+- [Terms of service](https://vokko.eu/terms)
+
+## API Evangelist rating
+
+**Kin Score 30.7** — thin · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 45.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 17.0 |
+
+**Agent readiness 30.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 8.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vokko-eu/](https://apis.io/providers/vokko-eu/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vokko: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vokko-eu/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
